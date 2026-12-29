@@ -1,0 +1,14 @@
+# Path records in a quantum switch
+
+**How often can a qubit pass almost perfectly through n completely depolarizing channels in coherent order?** If a monitor records the set of completed channels at each boundary independently with probability c/n, the largest asymptotic acceptance probability at conditional Bell fidelity tending to one is **exp(−3c/4)/4**.
+
+Read README.md for the physical question and resource costs.
+For the theorem and its assumptions use science/model.md (Which paths still interfere?).
+For derivations use science/proof.md (Hidden Pauli axes and independent cyclic tests).
+For the learning sequence use learning/README.md, M01 through M30.
+For attribution use references/RELATED_WORK.md and references/sources.json.
+Run python3 verification/check.py with Python 3.10 or later with NumPy.
+
+The length-four cyclic test passes with probability 7/16 and unnormalized Bell mass 1/4. The script enumerates orders within a cyclic orbit and also checks the Pauli cancellation law through six nonzero segments. The many-segment asymptotic uses the short-segment estimate.
+
+Reproduction instructions — verification/README.md
