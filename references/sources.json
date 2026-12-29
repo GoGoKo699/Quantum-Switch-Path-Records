@@ -1,0 +1,20 @@
+[
+  {
+    "authors": "Mark M. Wilde",
+    "title": "From Classical to Quantum Shannon Theory",
+    "url": "https://arxiv.org/abs/1106.1445v8",
+    "sections": "§§4.4–4.7, 5.3–5.4 and 9.5"
+  },
+  {
+    "authors": "G. Chiribella, M. Wilson and H. F. Chau",
+    "title": "Quantum and Classical Data Transmission through Completely Depolarising Channels in a Superposition of Cyclic Orders",
+    "url": "https://arxiv.org/abs/2005.00618",
+    "role": "Cyclic interference and its unmonitored error suppression supply the basic segment test. Independent set records force a separate symmetry bound and random segmentation."
+  },
+  {
+    "authors": "Communications Physics",
+    "title": "Cyclic order superpositions enable quantum information transmission through completely depolarizing channels",
+    "url": "https://www.nature.com/articles/s42005-026-02698-1",
+    "role": "The photonic implementation motivates a noisy-order question. The sparse set monitor specified here has its own interference model."
+  }
+]
