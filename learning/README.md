@@ -51,3 +51,9 @@ Eleven steps specify the routing and record model. The proof phase follows the s
 | M30 | [How does monitoring change the limit?](../science/proof.md) | Compare the single-orbit case with the randomly segmented construction. | M29 |
 
 [Overview](../README.md) · [Bibliography](../references/RELATED_WORK.md) · [Worked check](../verification/check.py)
+
+## What changes if the receiver accepts more often?
+
+Enumerate one and two nonzero segment labels. Why does the same best overlap require different Pauli corrections? With no cuts, use this fact to double the perfect-branch acceptance and compute the resulting fidelity.
+
+[Work through the argument](../science/acceptance-frontier.md) · [Check a finite case](../verification/check_acceptance_frontier.py)

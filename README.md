@@ -10,6 +10,10 @@
 
 The receiver learns where the cuts occurred. A uniform superposition of all orders and a cyclic symmetry test within each segment attain the bound without revealing the recorded sets. This construction uses n! order labels and makes no efficiency claim. The receiver measures the controller and may correct the target by a unitary.
 
+## What changes if the receiver accepts more often?
+
+The full limiting tradeoff is a sequence of straight lines. The first extra accepted trials have Bell fidelity 1/3. Even a receiver allowed to measure the order register and the transmitted qubit together cannot improve this curve. [Proof and example](science/acceptance-frontier.md)
+
 ## Read the argument
 
 - [Which paths still interfere?](science/model.md)

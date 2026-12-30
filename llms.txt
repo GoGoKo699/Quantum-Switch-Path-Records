@@ -12,3 +12,9 @@ Run python3 verification/check.py with Python 3.10 or later with NumPy.
 The length-four cyclic test passes with probability 7/16 and unnormalized Bell mass 1/4. The script enumerates orders within a cyclic orbit and also checks the Pauli cancellation law through six nonzero segments. The many-segment asymptotic uses the short-segment estimate.
 
 Reproduction instructions — verification/README.md
+
+## What changes if the receiver accepts more often?
+
+[Result, assumptions and limitations](science/acceptance-frontier.md) · [Worked question](learning/README.md) · [Finite check](verification/check_acceptance_frontier.py)
+
+Enumerate one and two nonzero segment labels. Why does the same best overlap require different Pauli corrections? With no cuts, use this fact to double the perfect-branch acceptance and compute the resulting fidelity.
